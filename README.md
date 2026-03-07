@@ -1,5 +1,7 @@
 # Fork & Brew ☕
 
+[🚀 Live Demo](https://nailaazeri-svg.github.io/fork-and-brew/)
+
 Fork & Brew is a modern responsive coffee shop website built using **HTML, CSS and JavaScript**.
 
 ## 🚀 Live Website
