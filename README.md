@@ -25,7 +25,7 @@ This project was developed during my frontend training at **Udemig**.
 Naila Azeri
 ## 📷 Website Preview
 
-![Fork & Brew Website](images/website-preview.png)
+![Fork & Brew Website](website-preview.png)
 
 
 
