@@ -31,6 +31,6 @@ Naila Azeri
 
 ![Fork & Brew Website](images/website-preview.png)
 
-![Fork & Brew Website](./website-preview.png)
+Naila Azeri
 
 
