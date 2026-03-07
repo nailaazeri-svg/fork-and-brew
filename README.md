@@ -37,7 +37,6 @@ This project was developed during my **Frontend Development training at Udemig**
 
 ## 📷 Website Preview
 
-![Fork & Brew Website](images/website-preview.png)
 
 
 ![Fork & Brew Website](images/website-preview.png)
