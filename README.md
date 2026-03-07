@@ -29,4 +29,6 @@ Naila Azeri
 
 ## 📷 Website Preview
 
-![Fork & Brew Website](website-preview.png)
+![Fork & Brew Website](./website-preview.png)
+
+
